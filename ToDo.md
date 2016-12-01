@@ -1,0 +1,32 @@
+There are a number of improvements to the BG Compass app that can be made over time. The following is a list of potential ones. 
+1. Interface with iWatch to display or provide:
+ a. Present estimated BG
+ b. Notify user of BG sample time or take insulin time (reminders).
+ c. Display present estimated BG plot? Maybe a polar?
+ d. Maybe input BG, carb and insulin data with circular slider?
+2. Add HA1c measurement recordings (actual blood HA1c measurements) in settings and use to refine HA1c estimation algorithm to fit individual users.
+3. Present HA1c estimate should be displayed on home screen.
+4. Add 1,5 AG estimate & trends (commented out and not working properly in existing code)?
+5. BG trends with daily & monthly statistics such as means, standard deviations, min, max, & % above and below targets.
+6. Estimated BG plot that changes color when glucagon pumping starts (approximately 30 mg/dL). Could also change plot color when estimated BG exceeds desired goals.
+7. Drag & drop or double touch BG test pop up reminder alerts on estimated BG plot. Also see #1b.
+8. Add timestamp data to touch plot estimated BG data readings? Might look crowded.
+9. Add favorite meal creation screen & code (maybe).
+10. Store backup of all data on iCloud and share data between paired iOS devices. This could also collect user statistics for improving the UI by measuring time increments during usage and saving this to the website.
+11. Bluetooth data exchange with BG meters and insulin pumps.
+12. Check geographic location at startup using CLLocations to select a alternatives for the nutrition database to use in food searches. This would be for OUS travel and use.
+13. Set up a website with user defined recipes with carbohydrate estimates and serving sizes. This could house the cloud data backup and UI statistics. Could also be a revenue generator to pay for operational expenses via subscription.
+14. Change insulin data storage and computation to include type of insulin dose (may use more than 1 type concurrently, such as Afrezza and Humalog).
+15. Add a subroutine to calculate insulin and carbohydrate sensitivities. Should be in the settings or tutorial or both. 
+16. Utilize fat, protein, and fiber content from nutrition databases to adjust food dose response time similar to or perhaps correlated to glycemic index. This could help with correcting timing errors associated with certain foods such as pizza, spaghetti.
+17. Consider adding restaurant locating with CLLocations for menus and nutrition data when available.
+18. Perhaps we could also make a Mac app that did detailed and fancy statistics and plots that could be printed and used for management and health care provider feedback.
+19. Add data import/export capability (the .csv routine that was never tested).
+20. Modify insulin sensitivity to accommodate the physiologic drop in sensitivity with increasing BG when over 180 mg/dL.
+21. Make an Android app similar to iOS app.
+22. Add insulin dose latency of perhaps 20 min to algorithm. - done
+23. Add Booleans switches for HA1c, 1,5 AG to settings to select whether or not to display these data.
+24. Add help screen and instructions wiki.
+25. Add international databases and languages. See 12.
+26. Add photo of foods (particularly meals) to database.
+27. Voice activation of data entry and/or app launch.
