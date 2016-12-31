@@ -1,3 +1,3 @@
 Here is a link to the User Manual Document:
 
-/Users/admin/Dropbox/BG Compass App User Manual.docx
+https://www.dropbox.com/scl/fi/x9zyz9d7wsqor7anf4puh?oref=e&r=AASnrdx750yHlGSzncrsB26w_EJ2hCJsPT0rjz3XHkHkfzbJ-6o5_AriYrq3WQ7GRycnRlk7pRHamuu2fRA0KdIo_ENsxrDCO_Xibc1tfoScLUIglXTlcorlVQ76YAQ7FBbKoCtpmZjYB5hWkWtG0FVkUgzhS7gsxNRmcP6MQwimiqFOf660iZwkyzsWTrREZ74&sm=1#
