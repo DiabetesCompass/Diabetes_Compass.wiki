@@ -6,7 +6,6 @@ There are a number of improvements to the BG Compass app that can be made over t
  c. Display present estimated BG plot? Maybe a polar?
  d. Maybe input BG, carb and insulin data with circular slider?
 2. Add HA1c measurement recordings (actual blood HA1c measurements) in settings and use to refine HA1c estimation algorithm to fit individual users.
-3. Present HA1c estimate should be displayed on home screen.
 4. Add 1,5 AG estimate & trends?
 5. BG trends with daily & monthly statistics such as means, standard deviations, min, max, & % above and below targets. This could include a trend plot of numeric or weighted average BG over time.
 6. Estimated BG plot that changes color when glucagon pumping starts (approximately 30 mg/dL). Could also change plot color when estimated BG exceeds desired goals.
@@ -17,8 +16,7 @@ There are a number of improvements to the BG Compass app that can be made over t
 11. Could also collect user statistics for improving the UI by measuring time increments during usage and saving this to a website created for this purpose. For example, insulin sensitivity decreases quite drastically as BG rises above 180 mg/dL (see #21). However, when and how much to decrease it in the app should depend on data collected over time.
 12. Bluetooth data exchange with BG meters and insulin pumps. This is now being done by openAPS artificial pancreas people.
 13. Check geographic location at startup using CLLocations to select a alternatives for the nutrition database to use in food searches. This would be for OUS travel and use 
-14. Set up a website with user defined recipes with carbohydrate estimates and serving sizes. This could house the cloud data backup and UI statistics. Could also be a revenue generator to pay for operational expenses via a small voluntary subscription.
-15. Change insulin data storage and computation to include type of insulin dose (may use more than 1 type concurrently, such as Afrezza and Humalog).
+14. Set up a website with user defined recipes with carbohydrate estimates and serving sizes. This could house the cloud data backup and UI statistics. Could also be a small revenue generator to pay for operational expenses via a small voluntary subscription.
 16. Add a subroutine to calculate insulin and carbohydrate sensitivities. Should be in the settings or tutorial or both. 
 17. Utilize fat, protein, and fiber content from nutrition databases to adjust food dose response time similar to or perhaps correlated to glycemic index. This could help with correcting timing errors associated with certain foods such as pizza, spaghetti.
 18. Consider adding restaurant locating with CLLocations for menus and nutrition data when available.
