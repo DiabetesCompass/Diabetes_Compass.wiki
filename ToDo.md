@@ -1,4 +1,4 @@
-There are a number of improvements to the BG Compass app that can be made over time. The following is a list of potential ones: 
+There are a number of improvements to the BG Compass app that can be made over time. The following is a list of potential ones (missing numbers are ones that have already been accomplished): 
 
 1. Interface with iWatch to display or provide: 
  a. Present estimated BG
