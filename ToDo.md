@@ -29,3 +29,4 @@ DONE-10. Store a backup of all data on iCloud and share data between paired iOS 
 25. Add international databases and languages. See 12. 
 26. Add photo of foods (particularly meals) to database. This would drastically increase memory usage for data storage.
 27. Voice activation of data entry and/or app launch.
+28. HA1c in many countries isn't listed as defined by IFCC. Therefore, there should be a selection of the preferred display in the settings screen and the code to convert from IFCC to each of the other formats. http://www.ngsp.org/ifccngsp.asp
